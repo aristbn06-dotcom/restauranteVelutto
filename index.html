@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurante Velutto</title>
+
+<style>
+
+/* GENERAL */
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fdf6f0;
+    text-align: center;
+}
+
+/* ENCABEZADO */
+.header{
+    background: linear-gradient(90deg, #8b0000, #c0392b);
+    color: white;
+    padding: 30px;
+}
+
+/* NAV */
+.nav{
+    background-color: #2c2c2c;
+    padding: 15px;
+}
+
+.nav a{
+    color: #f1c40f;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.nav a:hover{
+    color: white;
+}
+
+/* SECCIONES */
+.section{
+    width: 85%;
+    margin: 20px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* BANNER */
+
+/* BANNER */
+.banner {
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.banner img {
+    max-width: 100%;
+    max-height: 100%;
+}
+/* BOTONES */
+.btn{
+    background: linear-gradient(90deg, #c0392b, #e74c3c);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    margin: 10px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    transform: scale(1.05);
+}
+
+/* MENÚ */
+.menu-container{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card{
+    background-color: #fff8f0;
+    width: 250px;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+.imagen{
+    height: 150px;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.imagen img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* FORMULARIOS */
+input, textarea{
+    width: 90%;
+    padding: 10px;
+    margin: 10px auto;
+    display: block;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* GALERÍA */
+.galeria{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.foto{
+    width: 250px;
+    height: 180px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.foto img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* TEXTOS */
+h2{
+    color: #8b0000;
+}
+
+h3{
+    color: #c0392b;
+}
+
+/* FOOTER */
+.footer{
+    background-color: #2c2c2c;
+    color: #f1c40f;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+<div class="header">
+    <h1>Restaurante Velutto</h1>
+    <p>El mejor sabor Guatemalteco de la ciudad</p>
+</div>
+
+<!-- NAVEGACIÓN -->
+<div class="nav">
+    <a href="#">Inicio</a>
+    <a href="#">Menú</a>
+    <a href="#">Reservaciones</a>
+    <a href="#">Galería</a>
+    <a href="#">Contacto</a>
+</div>
+
+<!-- INICIO -->
+<div class="section">
+
+    <h2>Bienvenidos</h2>
+
+    <div class="banner">
+        <img src ="banner.jpeg" width="48%" height="300px">
+    </div>
+
+    <p>
+        Disfruta de los mejores platillos guatemaltecos en un ambiente elegante y familiar.
+    </p>
+
+    <button class="btn">Reservar</button>
+    <button class="btn">Ver Menú</button>
+
+</div>
+
+<!-- PROMOCIONES -->
+<div class="section">
+
+    <h2>Promociones Destacadas</h2>
+
+    <ul>
+        <li>2x1 en platos típicos los viernes</li>
+        <li>Bebida gratis en platillos familiares</li>
+        <li>20% de descuento en reservaciones online</li>
+    </ul>
+
+</div>
+
+<!-- SOBRE NOSOTROS -->
+<div class="section">
+
+    <h2>Sobre Nosotros</h2>
+
+    <h3>Historia</h3>
+    <p>
+        Nuestro restaurante nace en el corazón de Guatemala con la idea de compartir los sabores auténticos de nuestra tierra. Inspirados en recetas tradicionales transmitidas de generación en generación, ofrecemos una experiencia llena de cultura, tradición y sabor en cada platillo.
+    </p>
+
+    <h3>Misión</h3>
+    <p>
+        Brindar a nuestros clientes una experiencia gastronómica auténtica, ofreciendo platillos típicos guatemaltecos de alta calidad con un servicio cálido y un ambiente familiar.
+    </p>
+
+    <h3>Visión</h3>
+    <p>
+        Ser un restaurante reconocido en Guatemala por preservar y promover la cultura culinaria del país, destacando por nuestra excelencia en sabor, atención y tradición.
+    </p>
+
+    <h3>Valores</h3>
+    <ul>
+        <li>Tradición</li>
+        <li>Calidad</li>
+        <li>Responsabilidad</li>
+        <li>Hospitalidad</li>
+        <li>Pasión</li>
+    </ul>
+
+    <div class="banner">
+        <img src="Inicio.jpeg">
+    </div>
+
+</div>
+
+<!-- MENÚ DIGITAL -->
+<div class="section">
+
+    <h2>Menú Digital</h2>
+
+    <input type="text" placeholder="Buscar comida...">
+
+    <div class="menu-container">
+
+        <!-- PLATILLO 1 -->
+        <div class="card">
+
+            <div class="imagen">
+                <img src="pepian.jpeg" width="110%">
+            </div>
+
+            <h3>Pepián de Pollo</h3>
+
+            <p>
+               Tradicional guiso guatemalteco con especias y vegetales
+              </p>
+
+            <p><b>Precio:</b> Q95</p>
+
+        </div>
+
+        <!-- PLATILLO 2 -->
+        <div class="card">
+
+            <div class="imagen">
+                <img src="kak'ik.jpeg" width="110%">
+
+            </div>
+
+            <h3>Kak'ik</h3>
+
+            <p>
+                        Sopa tradicional de pavo con recado rojo y especias.
+
+            </p>
+
+            <p><b>Precio:</b> Q70</p>
+
+        </div>
+
+        <!-- PLATILLO 3 -->
+        <div class="card">
+
+            <div class="imagen">
+                <img src="enchiladas.jpeg" width="110%">
+
+            </div>
+
+            <h3>Enchiladas Guatemaltecas</h3>
+
+            <p>
+
+        Tostada con carne, vegetales y salsa tradicional.
+            </p>
+
+            <p><b>Precio:</b> Q60</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</style>
+</head>
+
+<body>
+<!-- RESERVACIONES -->
+<div class="section">
+
+    <h2>Reservaciones</h2>
+
+    <form>
+
+        <label>Nombre</label>
+        <input type="text">
+
+        <label>Fecha</label>
+        <input type="date">
+
+        <label>Hora</label>
+        <input type="time">
+
+        <label>Número de personas</label>
+        <input type="number">
+
+        <button class="btn">Confirmar Reservación</button>
+
+    </form>
+
+</div>
+
+<!-- CONTACTO -->
+<div class="section">
+
+    <h2>Contacto</h2>
+
+    <p><b>Dirección:</b>Ciudad de Guatemala. 45min (30.2 km)
+por Pan-American Highway/CA-1 y RN-10</p>
+    <p><b>Teléfono:</b> 1234-5678</p>
+    <p><b>Correo:</b> restaurantevelutto@gmail.com</p>
+
+    <div class="banner">
+        <div class="banner">
+    <iframe
+     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30893.59948118328!2d-90.7338202!3d14.559144249999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85890e74b3771e19%3A0x68ec9eeea79fd9a7!2sArco%20de%20Santa%20Catalina!5e0!3m2!1ses-419!2sgt!4v1777676837161!5m2!1ses-419!2sgt" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        
+    </iframe>
+</div>
+    </div>
+
+    <h3>Formulario de Contacto</h3>
+
+    <form>
+
+        <input type="text" placeholder="Tu nombre">
+
+        <input type="email" placeholder="Tu correo">
+
+        <textarea placeholder="Escribe tu mensaje"></textarea>
+
+        <button class="btn">Enviar</button>
+
+    </form>
+
+</div>
+
+<!-- GALERÍA -->
+<div class="section">
+
+    <h2>Galería</h2>
+
+    <div class="galeria">
+
+        <div class="foto">
+                <img src="entrada.jpeg" width="100%" height="177px">
+
+        </div>
+
+        <div class="foto">
+              <img src="patio.jpeg" width="100%" height="177px">
+
+        </div>
+
+        <div class="foto">
+                            <img src="entrada.jpeg" width="100%" height="177px">
+
+        </div>
+
+        <div class="foto">
+                            <img src="servidos.jpeg" width="100%" height="177px">
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+
+    <p>© 2026 Restaurante Velutto</p>
+
+</div>
+
+</body>
+</html>
